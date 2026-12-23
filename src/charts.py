@@ -30,9 +30,7 @@ def monthly_revenue():
     ax.set_xticks(range(0, len(data), 3))
     ax.set_ylabel("Revenue (£ thousand)", color=MUTED)
     ax.grid(axis="y", color="#eeeeee")
-    # December 2011 is a part month, so say so inside its bar.
-    ax.text(len(data) - 1, 20, "to\n9 Dec", ha="center", va="bottom", fontsize=8, color="white")
-    tidy(ax, "Sales peak every autumn (purchases with a customer ID)")
+    tidy(ax, "Sales peak every autumn (customers with an ID; December 2011 covers 9 days only)")
     fig.tight_layout()
     fig.savefig(REPORTS_DIR / "monthly_revenue.png", dpi=150)
 
