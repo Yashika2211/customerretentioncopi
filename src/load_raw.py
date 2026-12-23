@@ -1,6 +1,6 @@
 """Copy both Excel sheets into one Parquet file, without changing any values.
 
-Excel is slow to read (minutes), Parquet is fast (under a second), so we
+Excel is slow to read and Parquet is fast (under a second), so we
 convert once and use the Parquet file from then on.
 
 Run: python src/load_raw.py
@@ -26,6 +26,7 @@ def main():
     sheets = pd.read_excel(
         RAW_XLSX,
         sheet_name=None,
+        engine="calamine",  # much faster than the default Excel reader
         # Codes mix numbers and letters (85048, 79323P), so read them as text.
         dtype={"Invoice": "string", "StockCode": "string", "Description": "string"},
     )
