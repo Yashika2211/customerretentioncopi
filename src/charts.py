@@ -1,4 +1,4 @@
-"""Draw the Phase 1 charts from the saved report CSVs.
+"""Draw the report charts from the saved report CSVs.
 
 Run: python src/charts.py
 """
@@ -55,7 +55,31 @@ def segments():
     fig.savefig(REPORTS_DIR / "segments.png", dpi=150)
 
 
+def calibration():
+    data = pd.read_csv(REPORTS_DIR / "test_calibration.csv")
+    fig, ax = plt.subplots(figsize=(6.5, 6))
+    ax.plot([0, 100], [0, 100], color="#bbbbbb", linewidth=1)
+    ax.text(22, 25, "perfect calibration", color=MUTED, fontsize=9, rotation=45,
+            rotation_mode="anchor")
+    for model, color, marker, label in [
+        ("logistic", BLUE, "o", "Logistic regression"),
+        ("lightgbm", ORANGE, "s", "LightGBM"),
+    ]:
+        rows = data[data["model"] == model]
+        ax.plot(rows["predicted"] * 100, rows["actual"] * 100, color=color, marker=marker,
+                markersize=7, markeredgecolor="white", linewidth=2, label=label)
+    ax.set(xlim=(0, 100), ylim=(0, 100))
+    ax.set_xlabel("Predicted churn (%)", color=MUTED)
+    ax.set_ylabel("Actual churn (%)", color=MUTED)
+    ax.grid(color="#eeeeee")
+    ax.legend(frameon=False, loc="upper left", labelcolor=INK)
+    tidy(ax, "Both models predict too much churn on the test window")
+    fig.tight_layout()
+    fig.savefig(REPORTS_DIR / "calibration.png", dpi=150)
+
+
 if __name__ == "__main__":
     monthly_revenue()
     segments()
+    calibration()
     print(f"Charts saved in {REPORTS_DIR}")
