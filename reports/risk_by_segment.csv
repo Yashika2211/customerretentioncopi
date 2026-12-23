@@ -1,0 +1,7 @@
+segment,customers,mean_churn_probability,expected_spend_90d_gbp,revenue_at_risk_gbp
+Champions,1269,0.352,1465565.36,232171.63
+Loyal,1180,0.645,320509.68,179476.38
+Slipping high-value,312,0.839,52597.36,38786.72
+Recent low-value,581,0.729,52412.38,36496.89
+Cooling low-value,477,0.827,41651.8,33145.31
+Dormant,442,0.889,32005.36,27728.43
