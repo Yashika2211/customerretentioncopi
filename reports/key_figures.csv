@@ -1,0 +1,9 @@
+figure,value
+customers,5852.0
+orders,36594.0
+purchase_revenue_gbp,17068582.74
+returned_value_gbp,709953.43
+pct_revenue_without_customer_id,13.1
+pct_customers_with_one_order,27.6
+pct_net_spend_from_top_10pct_customers,63.3
+customers_with_zero_or_negative_net_spend,19.0
