@@ -1,0 +1,7 @@
+model,contacted,churners_found,precision,recall
+simple_rule,430,311,0.7233,0.1466
+logistic,430,337,0.7837,0.1588
+lightgbm,430,337,0.7837,0.1588
+simple_rule,2403,1532,0.6375,0.722
+logistic,2403,1622,0.675,0.7644
+lightgbm,2403,1616,0.6725,0.7615
