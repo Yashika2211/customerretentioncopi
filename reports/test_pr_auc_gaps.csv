@@ -1,0 +1,4 @@
+comparison,pr_auc_gap,low_95,high_95
+logistic - simple_rule,0.064,0.0474,0.079
+lightgbm - simple_rule,0.059,0.0417,0.076
+lightgbm - logistic,-0.005,-0.0121,0.0029
