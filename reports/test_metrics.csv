@@ -1,0 +1,4 @@
+model,flagged,precision,recall,pr_auc,brier,mean_predicted,actual_rate
+simple_rule,2403,0.6375,0.722,0.6597,0.2554,0.6704,0.4928
+logistic,3323,0.5974,0.9354,0.7237,0.2273,0.6698,0.4928
+lightgbm,3369,0.5954,0.9453,0.7186,0.2248,0.6634,0.4928
