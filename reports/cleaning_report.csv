@@ -1,0 +1,9 @@
+rule,rows,pct_of_raw,signed_value_gbp
+1_sheet_overlap,22523,2.11,377488.45
+2_exact_duplicate,11812,1.11,54228.42
+3_missing_customer_id,235151,22.03,2565542.41
+4_cancellation,18390,1.72,-1084812.98
+5_zero_or_negative_quantity,0,0.0,0.0
+6_zero_or_negative_price,70,0.01,0.0
+7_not_a_product,2829,0.27,306221.53
+kept,776596,72.76,17068582.74
