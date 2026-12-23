@@ -1,0 +1,11 @@
+feature,coefficient
+active_months,-0.8692
+orders_90d,-0.4146
+orders_365d,-0.2534
+avg_order_value,-0.244
+returned_365d,-0.0143
+distinct_products,-0.0063
+recency_days,-0.0011
+spend_365d,0.0129
+spend_90d,0.1871
+days_since_first_order,0.2567
