@@ -1,0 +1,6 @@
+figure,gbp
+expected_spend_all_customers,1937700.03
+actual_spend_all_customers,2766394.05
+expected_spend_of_customers_who_stayed,1556830.5
+estimated_revenue_at_risk,606751.32
+expected_spend_of_customers_who_churned,380869.52
